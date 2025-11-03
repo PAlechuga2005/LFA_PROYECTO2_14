@@ -1,0 +1,15 @@
+estado,clase,estado_destino
+0,CM,6
+0,DIG,1
+0,DOT,2
+0,GT,8
+0,LET,3
+0,LP,4
+0,LT,7
+0,RP,5
+0,WS,0
+1,DIG,1
+1,DOT,2
+2,DIG,2
+3,DIG,3
+3,LET,3
